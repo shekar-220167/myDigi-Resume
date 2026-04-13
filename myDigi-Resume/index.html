@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shekar Babu | Premium Developer Portfolio</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  
+  <!-- Custom Neon CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- PARTICLES BACKGROUND -->
+  <canvas id="particles-canvas"></canvas>
+  <div class="noise"></div>
+
+  <!-- NAVBAR -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand nav-brand" href="#home" id="navBrand">Shekar.dev</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse" aria-controls="navCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navCollapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="portfolioDrop" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Portfolio
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="portfolioDrop">
+              <li><a class="dropdown-item" href="#projects"><i class="bi bi-folder-fill me-2"></i>Projects</a></li>
+              <li><a class="dropdown-item" href="#education"><i class="bi bi-mortarboard-fill me-2"></i>Experience</a></li>
+              <li><a class="dropdown-item" href="#gallery"><i class="bi bi-images me-2"></i>Gallery</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#interactive"><i class="bi bi-toggles me-2"></i>Interactive</a></li>
+            </ul>
+          </li>
+          
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="#contact" class="btn-outline-glow mag-btn">
+              <span>Hire Me <i class="bi bi-arrow-right ms-1"></i></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME SECTION -->
+  <section id="home">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        
+        <!-- Text -->
+        <div class="col-12 col-lg-7 order-2 order-lg-1 reveal">
+          <div class="eyebrow"><i class="bi bi-stars"></i> System Online</div>
+          
+          <div class="glitch-wrap mb-2">
+            <h1 class="glitch" data-text="Shekar Babu">Shekar Babu</h1>
+          </div>
+          
+          <div class="type-wrap">
+            <span class="typed" id="typed-text"></span><span class="type-cursor"></span>
+          </div>
+          
+          <p class="lead-text mb-5">
+            Architecting premium digital experiences through elegant code and immersive design. 
+            Transforming complex systems into seamless user interfaces.
+          </p>
+
+          <!-- Interactive Stats -->
+          <div class="row g-3 mb-5">
+            <div class="col-4">
+              <div class="hero-stat">
+                <span class="hero-stat-num counter" data-target="25" data-suffix="+">0</span>
+                <span class="hero-stat-label">Projects</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="hero-stat" style="transition-delay: 0.1s;">
+                <span class="hero-stat-num counter" data-target="3" data-suffix=" Yrs">0</span>
+                <span class="hero-stat-label">Experience</span>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="hero-stat" style="transition-delay: 0.2s;">
+                <span class="hero-stat-num counter" data-target="100" data-suffix="%">0</span>
+                <span class="hero-stat-label">Dedication</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#projects" class="btn-glow mag-btn">Explore Work</a>
+            <button class="btn-outline-glow mag-btn" id="btnCV" style="padding: 13px 26px;">
+              <span><i class="bi bi-download me-2"></i>Download CV</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Profile Image -->
+        <div class="col-12 col-lg-5 order-1 order-lg-2 text-center text-lg-end reveal reveal-delay-2" id="heroImgFrame">
+          <div class="hero-img-frame">
+            <img src="images/profile.png" alt="Shekar Babu" class="hero-img">
+
+            <!-- Floating Neon Chips -->
+            <div class="float-chip float-chip-1">
+              <div class="chip-icon p"><i class="bi bi-code-slash text-white"></i></div>
+              <span>Full-Stack</span>
+            </div>
+            <div class="float-chip float-chip-2">
+              <div class="chip-icon c"><i class="bi bi-brush text-white"></i></div>
+              <span>UI/UX Design</span>
+            </div>
+            <div class="float-chip float-chip-3">
+              <div class="chip-icon g"><i class="bi bi-check-circle-fill text-white"></i></div>
+              <span>Available</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section-wrap">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        
+        <!-- Image -->
+        <div class="col-12 col-lg-5 text-center reveal">
+          <div class="about-img-wrap tilt-card">
+            <div class="tilt-card-inner">
+              <div class="tilt-card-glow"></div>
+              <img src="images/profile.png" alt="About Shekar" class="about-img">
+            </div>
+            <button class="btn btn-sm position-absolute top-0 end-0 m-3" 
+                    style="background: rgba(0,0,0,.6); border:1px solid var(--clr-p1); color: var(--text-1); backdrop-filter: blur(10px);"
+                    data-bs-toggle="popover" title="<i class='bi bi-trophy text-warning'></i> Top Achievements" 
+                    data-bs-content="1. National Hackathon Winner<br>2. 5★ Developer HackerRank" data-bs-html="true">
+              <i class="bi bi-award-fill me-1 text-warning"></i> Awards
+            </button>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="col-12 col-lg-7 ps-lg-5 reveal reveal-delay-2">
+          <div class="eyebrow"><i class="bi bi-person-fill"></i> About Identity</div>
+          <h2 class="heading-xl mb-4">Initializing <span class="grad">Profile...</span></h2>
+          
+          <div class="avail-badge mb-4"><div class="avail-dot"></div> Open for Opportunities</div>
+          
+          <p class="lead-text mb-4">
+            Hello, world! I am a passionate developer bridging the gap between logic and aesthetics.
+            Specializing in dynamic web applications, I bring futuristic designs to life while ensuring
+            robust, scalable backend architectures.
+          </p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-12 col-sm-6">
+              <div class="info-row">
+                <div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+                <div><div class="info-lbl">Location</div><div class="info-val">India, Earth</div></div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <div class="info-row">
+                <div class="info-icon"><i class="bi bi-envelope"></i></div>
+                <div><div class="info-lbl">Email</div><div class="info-val">shekar@dev.com</div></div>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn-outline-glow mag-btn" id="toggleExtra" style="padding: 10px 24px;">
+            <span><i class="bi bi-plus-circle-fill me-2"></i>System Internals</span>
+          </button>
+          
+          <div id="extraInfo" style="display: none; margin-top: 20px;">
+            <div class="contact-card" style="background: rgba(124,58,237,.05); border-color: rgba(124,58,237,.3);">
+              <i class="bi bi-terminal-fill fs-3 text-white"></i>
+              <div>
+                <strong class="text-white">Fun Fact:</strong> My code is 90% logic, 10% caffeine. 
+                I started coding by building game mods before transitioning to full-stack web development.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section-wrap">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="eyebrow"><i class="bi bi-cpu"></i> Neural Network</div>
+        <h2 class="heading-xl">Core <span class="grad">Competencies</span></h2>
+        <div class="s-divider" style="height: 4px; width: 0px; background: var(--grad-a); margin: 20px auto; border-radius: 2px; transition: width 1s var(--ease-out-expo);"></div>
+      </div>
+
+      <div class="row g-5">
+        <!-- Bars -->
+        <div class="col-12 col-lg-6 reveal">
+          <h4 class="mb-4 fw-bold">Proficiency Matrix</h4>
+          
+          <div class="skill-item">
+            <div class="skill-head">
+              <span class="skill-name"><i class="bi bi-file-code"></i> Frontend (React, BS5, Tailwind)</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill fill-a" data-w="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span class="skill-name"><i class="bi bi-server"></i> Backend (Python, Node, PHP)</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill fill-b" data-w="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span class="skill-name"><i class="bi bi-database"></i> Databases (MySQL, Mongo)</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill fill-c" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-head">
+              <span class="skill-name"><i class="bi bi-vector-pen"></i> UI/UX Design</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill fill-d" data-w="80"></div></div>
+          </div>
+        </div>
+
+        <!-- Tags & List -->
+        <div class="col-12 col-lg-6 reveal reveal-delay-2">
+          <h4 class="mb-4 fw-bold">Tech Stack</h4>
+          <div class="mb-5 d-flex flex-wrap gap-1">
+            <span class="tech-tag">JavaScript / TS</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">React.js</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">Bootstrap 5</span>
+            <span class="tech-tag">Git / GitHub</span>
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">REST APIs</span>
+            <span class="tech-tag">GraphQL</span>
+          </div>
+
+          <h4 class="mb-3 fw-bold">Certifications</h4>
+          <ul class="list-group cert-list">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="bi bi-patch-check-fill text-warning me-2"></i> Meta Frontend Dev</div>
+              <span class="pill pill-g">Verified</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="bi bi-cloud-check-fill text-info me-2"></i> AWS Cloud Practitioner</div>
+              <span class="pill pill-c">Verified</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+              <div><i class="bi bi-shield-lock-fill text-danger me-2"></i> Cybersecurity Basics</div>
+              <span class="pill pill-y">In Progress</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section-wrap">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="eyebrow"><i class="bi bi-folder-symlink"></i> Deployment</div>
+        <h2 class="heading-xl">Live <span class="grad">Executions</span></h2>
+        <div class="s-divider" style="height: 4px; width: 0px; background: var(--grad-b); margin: 20px auto; border-radius: 2px; transition: width 1s var(--ease-out-expo);"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Proj 1 -->
+        <div class="col-12 col-md-6 col-xl-4 reveal">
+          <div class="project-card tilt-card">
+            <div class="tilt-card-inner h-100">
+              <div class="tilt-card-glow"></div>
+              
+              <div class="proj-window">
+                <div class="proj-window-bar">
+                  <div class="win-dot r"></div><div class="win-dot y"></div><div class="win-dot g"></div>
+                  <div class="win-url-bar">https://app.ecommerce.local</div>
+                </div>
+                <div class="proj-preview" style="background: rgba(124,58,237,.15);">🛒</div>
+              </div>
+              
+              <div class="proj-body position-relative z-1">
+                <div class="proj-cat">Web App</div>
+                <h3 class="proj-title">E-Commerce Platform</h3>
+                <p class="proj-desc">Next-gen shopping experience with React, Stripe, and Redux state management.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="pill pill-p">React</span> <span class="pill pill-c">Node</span>
+                </div>
+                <button class="btn-outline-glow btn-sm w-100 open-modal" data-project="1">
+                  <span>View Source Details</span>
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Proj 2 -->
+        <div class="col-12 col-md-6 col-xl-4 reveal reveal-delay-2">
+          <div class="project-card tilt-card">
+            <div class="tilt-card-inner h-100">
+              <div class="tilt-card-glow"></div>
+              
+              <div class="proj-window">
+                <div class="proj-window-bar">
+                  <div class="win-dot r"></div><div class="win-dot y"></div><div class="win-dot g"></div>
+                  <div class="win-url-bar">https://ai.chat.dev</div>
+                </div>
+                <div class="proj-preview" style="background: rgba(6,182,212,.15);">🤖</div>
+              </div>
+              
+              <div class="proj-body position-relative z-1">
+                <div class="proj-cat">AI Integration</div>
+                <h3 class="proj-title">GPT-4 Sync Chat</h3>
+                <p class="proj-desc">Intelligent real-time websocket assistant with code syntax highlighting.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="pill pill-p">Python</span> <span class="pill pill-c">OpenAI</span>
+                </div>
+                <button class="btn-outline-glow btn-sm w-100 open-modal" data-project="2">
+                  <span>View Source Details</span>
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Proj 3 -->
+        <div class="col-12 col-md-6 col-xl-4 reveal reveal-delay-3">
+          <div class="project-card tilt-card">
+            <div class="tilt-card-inner h-100">
+              <div class="tilt-card-glow"></div>
+              
+              <div class="proj-window">
+                <div class="proj-window-bar">
+                  <div class="win-dot r"></div><div class="win-dot y"></div><div class="win-dot g"></div>
+                  <div class="win-url-bar">https://portal.university.edu</div>
+                </div>
+                <div class="proj-preview" style="background: rgba(16,185,129,.15);">🎓</div>
+              </div>
+              
+              <div class="proj-body position-relative z-1">
+                <div class="proj-cat">Full Stack</div>
+                <h3 class="proj-title">Student Portal</h3>
+                <p class="proj-desc">Legacy integrated student management system with OAuth & dashboards.</p>
+                <div class="d-flex flex-wrap gap-2 mb-4">
+                  <span class="pill pill-p">PHP</span> <span class="pill pill-y">MySQL</span>
+                </div>
+                <button class="btn-outline-glow btn-sm w-100 open-modal" data-project="3">
+                  <span>View Source Details</span>
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL FOR PROJECTS -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="d-flex align-items-center gap-3">
+            <div id="m-icon" class="fs-1"></div>
+            <div>
+              <h4 class="mb-1 fw-bold text-white" id="m-title">Title</h4>
+              <div id="m-cat"></div>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <h6 class="text-uppercase" style="color:var(--clr-p2); letter-spacing:1px; font-weight:700;">Log Entry</h6>
+              <p id="m-desc" style="color:var(--text-2); line-height:1.7; font-size:.95rem;"></p>
+              
+              <h6 class="text-uppercase mt-4" style="color:var(--clr-p2); letter-spacing:1px; font-weight:700;">Modules Loaded</h6>
+              <ul id="m-features" class="list-unstyled"></ul>
+            </div>
+            <div class="col-lg-4">
+              <div class="glass-card p-3 h-100">
+                <h6 class="text-uppercase" style="color:var(--clr-p1); letter-spacing:1px; font-weight:700;">Stack</h6>
+                <div id="m-tech" class="mb-4"></div>
+                
+                <h6 class="text-uppercase" style="color:var(--clr-p1); letter-spacing:1px; font-weight:700;">System Status</h6>
+                <div id="m-status" class="mb-4"></div>
+
+                <h6 class="text-uppercase" style="color:var(--clr-p1); letter-spacing:1px; font-weight:700;">Timestamp</h6>
+                <div id="m-year" style="color:var(--text-2); font-family:'JetBrains Mono', monospace;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer justify-content-between">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close Thread</button>
+          <a href="#" class="btn-glow mag-btn px-4">Execute Live <i class="bi bi-box-arrow-up-right ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE & EDUCATION -->
+  <section id="education" class="section-wrap">
+    <div class="container">
+      <div class="row g-5">
+        
+        <!-- Experience -->
+        <div class="col-12 col-lg-6 reveal">
+          <div class="eyebrow mb-4"><i class="bi bi-briefcase"></i> Timeline Logs</div>
+          <h2 class="heading-lg mb-5">Professional <span class="grad">Path</span></h2>
+          
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-date">2024 - Present</div>
+              <div class="tl-title">Full Stack Developer</div>
+              <div class="tl-org">Tech Innovations Hub</div>
+              <p class="tl-desc">Architecting robust React frontends and scalable FastAPI backend services. Decreased API latency by 45%.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-date">2023 - 2024</div>
+              <div class="tl-title">Frontend Intern</div>
+              <div class="tl-org">Creative Solutions Inc.</div>
+              <p class="tl-desc">Translated Figma UI designs into pixel-perfect responsive HTML/CSS/JS components using Bootstrap 5.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="col-12 col-lg-6 reveal reveal-delay-2">
+          <div class="eyebrow mb-4"><i class="bi bi-book"></i> Data Sources</div>
+          <h2 class="heading-lg mb-5">Academic <span class="grad">Origins</span></h2>
+          
+          <div class="glass-card p-4 mb-4">
+            <h4 class="fs-5 fw-bold text-white mb-1">B.Tech - Computer Science</h4>
+            <div class="text-info mb-2 fw-semibold" style="font-size:.85rem;">JNTU University | 2021 - 2025</div>
+            <p style="color:var(--text-2); font-size:.88rem;">Specialization in AI/ML & Web Technologies. Graduated with Honors.</p>
+          </div>
+
+          <div class="table-responsive glass-card p-2">
+            <table class="neon-table">
+              <thead>
+                <tr>
+                  <th>Academic Block</th>
+                  <th>Core Focus</th>
+                  <th>Integrity Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Year 4 - Capstone</td>
+                  <td>System Architecture</td>
+                  <td>
+                    <div class="mini-bar"><div class="mini-fill bg-success" style="width:97%"></div></div>
+                    97%
+                  </td>
+                </tr>
+                <tr>
+                  <td>Year 3 - Advanced</td>
+                  <td>Web Technologies</td>
+                  <td>
+                    <div class="mini-bar"><div class="mini-fill" style="background:var(--clr-p1); width:93%"></div></div>
+                    93%
+                  </td>
+                </tr>
+                <tr>
+                  <td>Year 2 - Core</td>
+                  <td>Data Structures</td>
+                  <td>
+                    <div class="mini-bar"><div class="mini-fill bg-warning" style="width:88%"></div></div>
+                    88%
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY (CAROUSEL) -->
+  <section id="gallery" class="section-wrap">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="eyebrow"><i class="bi bi-eye"></i> Visual Output</div>
+        <h2 class="heading-xl">Prototype <span class="grad">Gallery</span></h2>
+      </div>
+
+      <div class="row justify-content-center reveal">
+        <div class="col-12 col-lg-10">
+          <div id="galleryCarousel" class="carousel slide carousel-custom" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="gallery-frame" style="background: linear-gradient(45deg, #1A0B2E, #0F2027);">
+                  <i class="bi bi-cart3 text-white opacity-50"></i>
+                </div>
+                <div class="carousel-caption-glass text-start">
+                  <h5 class="fw-bold mb-1">Platform Interface</h5>
+                  <p class="mb-0 text-white-50 fs-sm">E-commerce UI Dashboard layout study.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="gallery-frame" style="background: linear-gradient(45deg, #0F2027, #203A43);">
+                  <i class="bi bi-robot text-white opacity-50"></i>
+                </div>
+                <div class="carousel-caption-glass text-start">
+                  <h5 class="fw-bold mb-1">AI Chat Module</h5>
+                  <p class="mb-0 text-white-50 fs-sm">Dark mode integration for bot terminal.</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE COMPONENTS / ACCORDION -->
+  <section id="interactive" class="section-wrap">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-8 reveal">
+          <div class="text-center mb-5">
+            <div class="eyebrow"><i class="bi bi-question-circle"></i> Knowledge Base</div>
+            <h2 class="heading-xl">System <span class="grad">Queries</span></h2>
+          </div>
+
+          <div class="accordion" id="faqAccordion">
+            <div class="faq-item">
+              <button class="accordion-button w-100 text-start border-0" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <i class="bi bi-code-square me-3" style="color:var(--clr-p1)"></i> What is your primary tech stack protocol?
+              </button>
+              <div id="faq1" class="collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  I operate primarily on the MERN stack (MongoDB, Express, React, Node) alongside Python/FastAPI for highly optimized microservices. Frontend architectures are built using Bootstrap 5, Tailwind CSS, and custom vanilla paradigms for peak performance.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="accordion-button collapsed w-100 text-start border-0" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <i class="bi bi-clock-history me-3" style="color:var(--clr-p2)"></i> Expected execution time for deployments?
+              </button>
+              <div id="faq2" class="collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  A standard landing protocol executes in 3-5 days. Full-scale robust applications and custom dashboards require a 3-6 week sprint cycle depending on data models and auth complexity.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="accordion-button collapsed w-100 text-start border-0" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <i class="bi bi-shield-check me-3" style="color:var(--clr-grn)"></i> Post-launch maintenance available?
+              </button>
+              <div id="faq3" class="collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Affirmative. High-level QA and a 30-day bug resolution guarantee are standard. Long-term patches and version bumps can be negotiated via retained SLAs.
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / TERMINAL INPUT -->
+  <section id="contact" class="section-wrap pb-0">
+    <div class="container">
+      <div class="row align-items-center mb-5 reveal">
+        <div class="col-lg-6">
+          <div class="eyebrow"><i class="bi bi-terminal"></i> Handshake</div>
+          <h2 class="heading-xl">Establish <span class="grad">Connection</span></h2>
+          <p class="lead-text mt-3">Ready to initialize a new project? Transmit your parameters below and I will respond within standard cycles.</p>
+        </div>
+        <div class="col-lg-5 offset-lg-1">
+          <div class="contact-card">
+            <div class="c-icon"><i class="bi bi-envelope-at"></i></div>
+            <div><div class="c-lbl">Primary Comms</div><div class="c-val">shekar.dev@gmail.com</div></div>
+          </div>
+          <div class="contact-card">
+            <div class="c-icon"><i class="bi bi-geo"></i></div>
+            <div><div class="c-lbl">Base Loc</div><div class="c-val">Hyderabad, Earth 🌍</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center reveal reveal-delay-2">
+        <div class="col-12 col-xl-10">
+          <div class="glass-card" style="padding: 40px; border-bottom-left-radius: 0; border-bottom-right-radius: 0; border-bottom: 0;">
+            <form id="contactForm" novalidate>
+              <div class="row g-4">
+                
+                <div class="col-md-6">
+                  <label class="form-label">Client_ID [Name]</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-person"></i></span>
+                    <input type="text" class="form-control" id="cName" placeholder="Enter name" required>
+                  </div>
+                </div>
+                
+                <div class="col-md-6">
+                  <label class="form-label">Return_Address [Email]</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                    <input type="email" class="form-control" id="cEmail" placeholder="system@domain.com" required>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Auth_Token [Password] <span class="text-muted fw-normal text-lowercase">(Optional)</span></label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-key"></i></span>
+                    <input type="password" class="form-control" id="cPassword" placeholder="Secure payload...">
+                    <button class="btn border" type="button" id="togglePwd" style="background:rgba(255,255,255,.03); border-color:var(--clr-border)!important; color:var(--text-1);">
+                      <i class="bi bi-eye-fill"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Execution Type [Service]</label>
+                  <select class="form-select" id="cService" required>
+                    <option value="" disabled selected>Select Protocol...</option>
+                    <option value="1">Frontend UI Construction</option>
+                    <option value="2">Backend API Engineering</option>
+                    <option value="3">Full Pipeline Deployment</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Resource Allocation [Budget]</label>
+                  <div class="d-flex flex-wrap gap-4 mt-2">
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="budget" id="b1" checked>
+                      <label class="form-check-label" for="b1">Standard</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="budget" id="b2">
+                      <label class="form-check-label" for="b2">Pro</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="budget" id="b3">
+                      <label class="form-check-label" for="b3">Enterprise (Max Resources)</label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Payload Data [Message]</label>
+                  <textarea class="form-control" id="cMessage" rows="4" placeholder="Inject task parameters here..." required></textarea>
+                </div>
+
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn-glow w-100 py-3" id="cSubmit" style="font-size:1.1rem; letter-spacing:1px;">
+                    <i class="bi bi-send-fill me-2"></i> Transmit Packet
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center g-4">
+        <div class="col-md-4">
+          <span class="footer-brand mb-0">Shekar.dev</span>
+          <p class="text-muted fs-sm mb-0">Runtime initialized: 2026</p>
+        </div>
+        
+        <div class="col-md-4 text-center">
+          <div class="d-flex justify-content-center gap-3">
+            <a href="#" class="social-a" data-bs-toggle="tooltip" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-a" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-a" data-bs-toggle="tooltip" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-4 text-md-end">
+          <div class="input-group" style="max-width:300px; margin-left:auto;">
+            <input type="email" class="form-control" id="newsletterEmail" placeholder="Ping email for updates...">
+            <button class="btn btn-primary bg-transparent border border-secondary text-primary" id="newsletterBtn">
+              <i class="bi bi-wifi"></i>
+            </button>
+          </div>
+          <div id="newsletterMsg" class="mt-2 text-success" style="display:none; font-size:.8rem; font-family:'JetBrains Mono',monospace;">> Sub_Added_Successfully</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST CONTAINER & BACK TO TOP -->
+  <div class="neon-toast-wrap"></div>
+  <button id="btt" title="Scroll Top"><i class="bi bi-chevron-up"></i></button>
+
+  <!-- SCRIPTS -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
